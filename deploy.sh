@@ -4,7 +4,7 @@ set +e
 # deploy klms
 # ./deploy.sh
 
-LANFOLDER="lan05"
+LANFOLDER="lan06"
 BASE_DIR=`dirname $0`
 
 
